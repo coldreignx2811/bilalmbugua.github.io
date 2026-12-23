@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#070b14">
+  <title>Bilal Mbugua | Personal Website</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main id="gate" class="gate">
+    <div class="glow"></div>
+    <section class="panel">
+      <div class="mark">BM<span>_</span></div>
+      <p class="eyebrow">SECURE ACCESS PORTAL</p>
+      <h1>BILAL MBUGUA</h1>
+      <p class="muted">Enter the visitor passcode to continue.</p>
+      <form id="visitor-form">
+        <label for="visitor-code">VISITOR PASSCODE</label>
+        <input id="visitor-code" type="password" autocomplete="current-password"
+               placeholder="Enter passcode" required>
+        <button type="submit">UNLOCK WEBSITE <span>↗</span></button>
+        <p id="gate-message" class="message" aria-live="polite"></p>
+      </form>
+      <p class="footnote">PERSONAL WEBSITE · ACCESS CONTROL PREVIEW</p>
+    </section>
+  </main>
+
+  <div id="site" class="site hidden">
+    <header class="topbar">
+      <a class="brand" href="#home">BM<span>_</span></a>
+      <nav>
+        <a href="#about">About</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#private">Private Zone</a>
+      </nav>
+      <button id="lock-button" class="small-button">Lock</button>
+    </header>
+    <section id="home" class="hero">
+      <p class="eyebrow">PERSONAL SPACE</p>
+      <h2>YOUR WORLD.<br><span>YOUR IDENTITY.</span></h2>
+      <p>A personal space for ideas, interests, memories and updates.</p>
+      <a class="outline-link" href="#about">EXPLORE <span>↓</span></a>
+    </section>
+    <section id="about" class="content-section">
+      <p class="eyebrow">01 / PROFILE</p>
+      <h2>About <span>Bilal</span></h2>
+      <p class="body-copy">Bilal Mbugua</p>
+      <p class="muted">A longer biography can be added later.</p>
+    </section>
+    <section id="gallery" class="content-section">
+      <p class="eyebrow">02 / COLLECTION</p>
+      <h2>My <span>Gallery</span></h2>
+      <div class="empty-gallery">
+        <div class="plus">＋</div>
+        <p>Photos and videos can be added here later.</p>
+      </div>
+    </section>
+    <section id="private" class="content-section">
+      <p class="eyebrow">03 / RESTRICTED AREA</p>
+      <h2>Private <span>Zone</span></h2>
+      <p class="muted">Request access to this section. This starter version does not send verification messages or store requests.</p>
+      <form id="request-form" class="request-form">
+        <label for="full-name">YOUR NAME</label>
+        <input id="full-name" name="name" autocomplete="name" placeholder="Full name" required>
+        <label for="contact">EMAIL OR PHONE</label>
+        <input id="contact" name="contact" autocomplete="email" placeholder="Your email or phone" required>
+        <label for="reason">WHY DO YOU NEED ACCESS? (OPTIONAL)</label>
+        <textarea id="reason" name="reason" rows="3" placeholder="Short reason"></textarea>
+        <button type="submit">PREVIEW ACCESS REQUEST <span>↗</span></button>
+        <p id="request-message" class="message" aria-live="polite"></p>
+      </form>
+    </section>
+    <footer>© <span id="year"></span> BILAL MBUGUA · PERSONAL WEBSITE</footer>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
